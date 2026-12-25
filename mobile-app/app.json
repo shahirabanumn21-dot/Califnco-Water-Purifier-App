@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Califnco",
+    "slug": "califnco",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.califnco.mobile",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-web-browser",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#075985",
+          "defaultChannel": "califnco-orders"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ec5973a4-8dfc-4e2c-b330-79af3dd7d7f8"
+      }
+    },
+    "owner": "shahira21s-team"
+  }
+}
